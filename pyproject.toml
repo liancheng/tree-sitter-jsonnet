@@ -29,4 +29,9 @@ build = "cp310-*"
 build-frontend = "build"
 
 [dependency-groups]
-dev = ["pytest>=9.1.1", "tree-sitter>=0.25.2,<0.26"]
+dev = [
+  "pytest>=9.1.1",
+  "tree-sitter>=0.25.2,<0.26",
+  "setuptools>=62.4.0",
+  "wheel",
+]
